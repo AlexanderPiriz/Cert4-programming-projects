@@ -1,0 +1,21 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Week 2</title>
+
+</head>
+<body>
+
+
+	<form>
+	 <label for="Fnumber">First Number:</label><br><br>
+	 <input type="text"id=fnumber"number="fnumber"><br><br>
+	 <label for="secondName">Second Number:</label><br><br>
+	 <input type="text"id=secondNumber"name="secondnumber"><br><br>
+	 <input type="submit"value="Submit">
+	 </form>
+	 
+	<script src="Scripts2.js"</script>	
+</body>
+</html>

@@ -1,0 +1,14 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.AssemblyInfoInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.AssemblyInfo.cs
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\bin\Debug\net8.0\First Program.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\bin\Debug\net8.0\First Program.deps.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\bin\Debug\net8.0\First Program.runtimeconfig.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\bin\Debug\net8.0\First Program.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\bin\Debug\net8.0\First Program.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\refint\First Program.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\First Program.genruntimeconfig.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\First Program\First Program\obj\Debug\net8.0\ref\First Program.dll

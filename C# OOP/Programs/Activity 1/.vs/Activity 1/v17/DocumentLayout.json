@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Programs\\Activity 1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A63FA38-57EC-4C5D-9E38-1EF32F5D6D52}|Activity 1\\Activity 1.csproj|c:\\users\\alexa\\onedrive\\desktop\\tafe cert 4 it\\semester 1 2025\\tuesday object oriented programming\\programs\\activity 1\\activity 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4A63FA38-57EC-4C5D-9E38-1EF32F5D6D52}|Activity 1\\Activity 1.csproj|solutionrelative:activity 1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Programs\\Activity 1\\Activity 1\\Program.cs",
+              "RelativeDocumentMoniker": "Activity 1\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Programs\\Activity 1\\Activity 1\\Program.cs",
+              "RelativeToolTip": "Activity 1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-02-11T08:11:26.62Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

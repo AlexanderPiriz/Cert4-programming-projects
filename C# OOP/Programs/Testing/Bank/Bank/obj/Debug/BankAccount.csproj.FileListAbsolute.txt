@@ -1,0 +1,7 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\bin\Debug\Bank.exe.config
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\bin\Debug\Bank.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\bin\Debug\Bank.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\obj\Debug\BankAccount.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\obj\Debug\BankAccount.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\obj\Debug\Bank.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Bank\Bank\obj\Debug\Bank.pdb

@@ -1,0 +1,59 @@
+
+#Global Variables
+accountsFileName = "accounts.txt"
+
+#You will need a variable here to track if the user is logged in
+
+#Functions
+def ViewExistingAccounts():
+    print("View Existing Accounts")
+    return
+
+def DoOption2():
+    print("Doing option 2")
+    return
+
+def DoOption3():
+    print("Doing option 3")
+    return
+
+#Main Program
+selection = 0
+while selection != 4:
+    # Display Menu
+    #   Display Title - (Title of Menu)
+    print("")
+    print("------------")
+    print("Accounts Management Program")
+    #   List the options - (Enumerate - Add numbers or characters)
+    print("1 - View Existing Accounts")
+    print("2 - Option 2")
+    print("3 - Option 3")
+    print("4 - Quit")
+    # 
+    # Ask for a choice
+    #   Get the choice from the user - (numbers or letters)
+    #   (Future - check that the choice is valid)
+    selection = int(input("What do you choose? "))
+    # Confirm input
+    #print("Selection received is: ", Selection)
+    # 
+    # Act on the choice
+    #   Determine option chosen
+    #     IF option 1 THEN
+    #       Perform Option 1
+    #     ELIF option 2 THEN
+    #       Do Option 2
+    #     ELSE
+    #       Do option 3
+    if selection == 1:
+        ViewExistingAccounts()
+    elif selection == 2:
+        DoOption2()
+    elif selection == 3:
+        DoOption3()
+    elif selection == 4:
+        print("Quitting")
+    else:
+        print("Error - Choose from 1, 2, 3 or 4")
+

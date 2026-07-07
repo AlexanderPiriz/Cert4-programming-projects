@@ -1,0 +1,4 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task2.1\Task2.1\obj\Debug\net8.0\Task2.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task2.1\Task2.1\obj\Debug\net8.0\Task2.1.AssemblyInfoInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task2.1\Task2.1\obj\Debug\net8.0\Task2.1.AssemblyInfo.cs
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task2.1\Task2.1\obj\Debug\net8.0\Task2.1.csproj.CoreCompileInputs.cache

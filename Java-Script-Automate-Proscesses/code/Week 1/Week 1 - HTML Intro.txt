@@ -1,0 +1,27 @@
+Install Notepad++ - https://notepad-plus-plus.org/
+
+File > Save As > week1.html (hyper Text Markup Language)
+
+HTML 101
+<head>  </head>  Behind the scenes
+<body>  </body>  Displays on the screen
+
+<h1>  </h1>  Heading
+<p>   </p>   Paragraph
+<br />       Break (new line).. No end tag
+
+
+Making changes
+Save .html > Browser Refresh
+
+Attributes
+<h1 id="MyWebsite">My Website</h1>
+
+Forms
+
+<form>  - Defines a form
+
+</form>
+
+<label> </label> - Label
+<input type="text" id="fname" name="fname"> 

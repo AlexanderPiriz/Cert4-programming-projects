@@ -1,0 +1,70 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/27.0.9 Chrome/134.0.6998.205 Electron/35.4.0 Safari/537.36" version="27.0.9">
+  <diagram name="Page-1" id="vI9Dv_ZfzAuyAT9qQd1F">
+    <mxGraphModel dx="1025" dy="516" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-1" value="Employee" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+          <mxGeometry x="170" y="270" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-2" value="Manager" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" parent="1" vertex="1">
+          <mxGeometry x="740" y="280" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-3" value="" style="whiteSpace=wrap;html=1;aspect=fixed;" parent="1" vertex="1">
+          <mxGeometry x="245" y="220" width="420" height="420" as="geometry" />
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-8" value="Approve TimeSheets for Proscessing" style="ellipse;whiteSpace=wrap;html=1;fillColor=#FFF2CC;" parent="1" vertex="1">
+          <mxGeometry x="510" y="280" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-9" value="" style="endArrow=none;html=1;rounded=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" target="ASwwF2MZf7taTJ4wAMy--6" edge="1" source="NMPiPZRVdWmed_Uhw4mS-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="120" y="380" as="sourcePoint" />
+            <mxPoint x="360.3599999999999" y="349.36" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-11" value="" style="endArrow=none;html=1;rounded=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;exitX=0;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" edge="1" target="NMPiPZRVdWmed_Uhw4mS-8" source="NMPiPZRVdWmed_Uhw4mS-2">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="710" y="380" as="sourcePoint" />
+            <mxPoint x="580" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="NMPiPZRVdWmed_Uhw4mS-14" value="Calculate Pay, Tax and Superanuation Based on Timesheets provided" style="ellipse;whiteSpace=wrap;html=1;fillColor=#99FF33;" parent="1" vertex="1">
+          <mxGeometry x="380" y="450" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--5" value="Payroll Manament System" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+          <mxGeometry x="330" y="170" width="160" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--6" value="Submit Electronic Timesheets" style="ellipse;whiteSpace=wrap;html=1;fillColor=#97D077;" vertex="1" parent="1">
+          <mxGeometry x="305" y="230" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--10" value="Payroll Officer" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;" vertex="1" parent="1">
+          <mxGeometry x="170" y="440" width="30" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--11" value="Export Payslip&amp;nbsp;&lt;div&gt;data&amp;nbsp;&lt;/div&gt;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#66FFFF;" vertex="1" parent="1">
+          <mxGeometry x="380" y="540" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--12" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="ASwwF2MZf7taTJ4wAMy--10">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="540" as="sourcePoint" />
+            <mxPoint x="380" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--13" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.019;entryY=0.283;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="ASwwF2MZf7taTJ4wAMy--10" target="ASwwF2MZf7taTJ4wAMy--11">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="540" as="sourcePoint" />
+            <mxPoint x="460" y="490" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--14" value="View Payslips" style="ellipse;whiteSpace=wrap;html=1;fillColor=#99FFCC;" vertex="1" parent="1">
+          <mxGeometry x="305" y="330" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="ASwwF2MZf7taTJ4wAMy--15" value="" style="endArrow=none;html=1;rounded=0;exitX=1;exitY=0.3333333333333333;exitDx=0;exitDy=0;exitPerimeter=0;" edge="1" parent="1" source="NMPiPZRVdWmed_Uhw4mS-1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="410" y="440" as="sourcePoint" />
+            <mxPoint x="310" y="350" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

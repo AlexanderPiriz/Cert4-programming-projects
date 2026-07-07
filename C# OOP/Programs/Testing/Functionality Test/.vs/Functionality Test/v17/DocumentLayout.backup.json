@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Programs\\Testing\\Functionality Test\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EDCC5D9-32F7-49D1-88B1-118D6ACD3C57}|Functionality Test\\Functionality Test.csproj|c:\\users\\alexa\\onedrive\\desktop\\c# applications\\csv export test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CSV Export Test.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\C# Applications\\CSV Export Test.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\..\\..\\C# Applications\\CSV Export Test.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\C# Applications\\CSV Export Test.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\..\\..\\C# Applications\\CSV Export Test.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvyYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-21T08:30:28.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

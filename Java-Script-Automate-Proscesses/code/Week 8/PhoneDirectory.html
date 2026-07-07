@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Contact Directory</title>
+	 
+  </head>
+  <body>
+    <h1>Contact Directory</h1>
+
+	 <form>
+      <label for="insertName">Name:</label><br/>
+      <input type="text" id="insertName" name="insertName" ><br/>
+      <label for="insertPhone">Phone:</label><br>
+      <input type="text" id="insertPhone" name="insertPhone"><br/>
+      <input type="submit" value="Save" onclick="saveContact()">
+		<br /><br /><br /><br />
+      <label for="findName">Name:</label><br>
+      <input type="text" id="findName" name="findName"><br/>
+      <input type="submit" value="Find" onclick="findContact()">		
+		<input type="submit" value="Remove" onclick="removeContact()">	
+    </form> 
+	 
+	 <p id="output">This is a paragraph</p>
+	 
+	 <script src="scripts.js"></script>
+  </body>
+</html>

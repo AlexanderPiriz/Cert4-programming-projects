@@ -1,0 +1,134 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{91C83D0C-A41A-41CD-BF3E-84E21DA10FB2}|Task1\\Task1.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{91C83D0C-A41A-41CD-BF3E-84E21DA10FB2}|Task1\\Task1.csproj|solutionrelative:task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF7585FD-AAC2-4D67-9037-1F811931ECAD}|Task5\\Task5.csproj|c:\\users\\alexa\\onedrive\\desktop\\tafe cert 4 it\\semester 1 2025\\tuesday object oriented programming\\assesments\\completed\\part 1\\cl_ooprogramming_ae_sk_appx\\task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF7585FD-AAC2-4D67-9037-1F811931ECAD}|Task5\\Task5.csproj|solutionrelative:task5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5E66B91E-C975-4F02-B144-4718FE1D1601}|Task2\\Task2.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5E66B91E-C975-4F02-B144-4718FE1D1601}|Task2\\Task2.csproj|solutionrelative:task2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8FF5DD4-EF89-4CC4-9949-532A8D3933F5}|Task4\\Task4.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8FF5DD4-EF89-4CC4-9949-532A8D3933F5}|Task4\\Task4.csproj|solutionrelative:task4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|solutionrelative:task3\\teacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|solutionrelative:task3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\task3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{78DDA8A1-0740-4258-BA47-D216591B3364}|Task3\\Task3.csproj|solutionrelative:task3\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task2\\Program.cs",
+              "RelativeDocumentMoniker": "Task2\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task2\\Program.cs",
+              "RelativeToolTip": "Task2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:37:53.899Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task1\\Program.cs",
+              "RelativeDocumentMoniker": "Task1\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task1\\Program.cs",
+              "RelativeToolTip": "Task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-19T09:18:26.796Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task5\\Program.cs",
+              "RelativeDocumentMoniker": "Task5\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task5\\Program.cs",
+              "RelativeToolTip": "Task5\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwCQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:15:45.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task4\\Program.cs",
+              "RelativeDocumentMoniker": "Task4\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task4\\Program.cs",
+              "RelativeToolTip": "Task4\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAUwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T11:06:37.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Program.cs",
+              "RelativeDocumentMoniker": "Task3\\Program.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Program.cs",
+              "RelativeToolTip": "Task3\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAASwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T10:52:40.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Student.cs",
+              "RelativeDocumentMoniker": "Task3\\Student.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Student.cs",
+              "RelativeToolTip": "Task3\\Student.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-18T10:47:06.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Teacher.cs",
+              "DocumentMoniker": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Teacher.cs",
+              "RelativeDocumentMoniker": "Task3\\Teacher.cs",
+              "ToolTip": "C:\\Users\\Alexa\\OneDrive\\Desktop\\Tafe Cert 4 IT\\Semester 1 2025\\Tuesday Object Oriented Programming\\Assesments\\Completed\\Part 1\\Cl_OOProgramming_AE_Sk_Appx\\Task3\\Teacher.cs",
+              "RelativeToolTip": "Task3\\Teacher.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwBIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-06-10T11:20:46.012Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+header {
+    border-bottom: solid 15px #424754;
+}
+header:after {
+    display: block;
+    content: '';
+    background-color: #077a99;
+    height: 10px;
+    width: 100%;
+}
+.header-banner {
+    border-bottom: 4px solid #94b2bf;
+}
+.btn-primary {
+   background-color: #294CBC;
+   border-color: #294CBC;
+   color: white;
+}
+.btn-info {
+    background-color: #077A99;
+    border-color: #077A99;
+    color: white;
+}
+.btn-danger {
+    background-color: #B11030;
+    border-color: #B11030;
+    color: white;
+}
+footer {
+    margin-top: auto;
+}
+.gelos-footer {
+    background-color: #424754;
+    color: white;
+    font-size: 0.95em;
+}

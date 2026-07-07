@@ -1,0 +1,20 @@
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\bin\Debug\Task4.exe.config
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\bin\Debug\Task4.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\bin\Debug\Task4.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\obj\Debug\Task4.csprojAssemblyReference.cache
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\obj\Debug\Task4.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task4\obj\Debug\Task4.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\bin\Debug\Task4.exe.config
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\bin\Debug\Task4.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\bin\Debug\Task4.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\obj\Debug\Task4.csprojAssemblyReference.cache
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\obj\Debug\Task4.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task4\obj\Debug\Task4.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\bin\Debug\Task4.exe.config
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\bin\Debug\Task4.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\bin\Debug\Task4.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\obj\Debug\Task4.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\obj\Debug\Task4.exe.config
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\obj\Debug\Task4.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\obj\Debug\Task4.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Part 1\Cl_OOProgramming_AE_Sk_Appx\Task4\obj\Debug\Task4.pdb

@@ -1,0 +1,20 @@
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\bin\Debug\Task1.exe.config
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\bin\Debug\Task1.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\bin\Debug\Task1.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\obj\Debug\Task1.csprojAssemblyReference.cache
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\obj\Debug\Task1.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413\Task1\obj\Debug\Task1.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\bin\Debug\Task1.exe.config
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\bin\Debug\Task1.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\bin\Debug\Task1.pdb
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\obj\Debug\Task1.csprojAssemblyReference.cache
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\obj\Debug\Task1.exe
+C:\temp\CIV\Programming 1\AE_3_of_3 (skills)\ICTPRG430_ICTPRG413_SR1\Task1\obj\Debug\Task1.pdb
+C:\Users\Alexa\OneDrive\Desktop\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.exe
+C:\Users\Alexa\OneDrive\Desktop\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Assesments\Cl_OOProgramming_AE_Sk_Appx\Task1\obj\Debug\Task1.pdb

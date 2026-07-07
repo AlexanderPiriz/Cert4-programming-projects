@@ -1,0 +1,23 @@
+#open file to add user name and password
+writeFile = open("accounts.txt" ,"a")
+ 
+#Set up empty lists (columns)
+userName = []
+password = []
+
+
+
+#Enter a Name (userName and password)
+userName = input("Please enter a name: ")
+password = input("Please enter a password:")
+if len(password) >10:
+else 
+print ("please enter minimum 10 charicters")
+     
+ 
+#Write the data (loop)
+for i in range(len(userName)):
+    writeFile.write(userName[i] + " " + password[i] + ","  "\n")
+ 
+#Close file
+writeFile.close()

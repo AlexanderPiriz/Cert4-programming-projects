@@ -1,0 +1,10 @@
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\bin\Release\Week12Practice.exe.config
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\bin\Release\Week12Practice.exe
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\bin\Release\Week12Practice.pdb
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.csproj.AssemblyReference.cache
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.Form1.resources
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.Properties.Resources.resources
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.csproj.GenerateResource.cache
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.csproj.CoreCompileInputs.cache
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.exe
+C:\Users\shali\Documents\TAFE\Term 1_2024\Tuesday evening\Class guide\Week 12\Week 12 Practice\Week12Practice\obj\Release\Week12Practice.pdb

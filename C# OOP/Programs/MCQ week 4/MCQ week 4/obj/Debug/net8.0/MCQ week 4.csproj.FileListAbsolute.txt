@@ -1,0 +1,14 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\bin\Debug\net8.0\MCQ week 4.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\bin\Debug\net8.0\MCQ week 4.deps.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\bin\Debug\net8.0\MCQ week 4.runtimeconfig.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\bin\Debug\net8.0\MCQ week 4.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\bin\Debug\net8.0\MCQ week 4.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.AssemblyInfoInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.AssemblyInfo.cs
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\refint\MCQ week 4.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\MCQ week 4.genruntimeconfig.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\MCQ week 4\MCQ week 4\obj\Debug\net8.0\ref\MCQ week 4.dll

@@ -1,0 +1,2 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Functionality Test\Functionality Test\obj\Debug\Functionality Test.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Testing\Functionality Test\Functionality Test\obj\Debug\Functionality Test.csproj.CoreCompileInputs.cache

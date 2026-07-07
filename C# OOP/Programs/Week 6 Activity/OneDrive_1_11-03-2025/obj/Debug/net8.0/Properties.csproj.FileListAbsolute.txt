@@ -1,0 +1,28 @@
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\bin\Debug\net8.0\Properties.exe
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\bin\Debug\net8.0\Properties.deps.json
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\bin\Debug\net8.0\Properties.runtimeconfig.json
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\bin\Debug\net8.0\Properties.dll
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\bin\Debug\net8.0\Properties.pdb
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.AssemblyInfoInputs.cache
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.AssemblyInfo.cs
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.csproj.CoreCompileInputs.cache
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.dll
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\refint\Properties.dll
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.pdb
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\Properties.genruntimeconfig.cache
+C:\Users\shali\Documents\TAFE\Term 1 2025\Tuesday evening\Properties\obj\Debug\net8.0\ref\Properties.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\bin\Debug\net8.0\Properties.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\bin\Debug\net8.0\Properties.deps.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\bin\Debug\net8.0\Properties.runtimeconfig.json
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\bin\Debug\net8.0\Properties.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\bin\Debug\net8.0\Properties.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.AssemblyInfoInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.AssemblyInfo.cs
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\refint\Properties.dll
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\Properties.genruntimeconfig.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Week 6 Activity\OneDrive_1_11-03-2025\obj\Debug\net8.0\ref\Properties.dll

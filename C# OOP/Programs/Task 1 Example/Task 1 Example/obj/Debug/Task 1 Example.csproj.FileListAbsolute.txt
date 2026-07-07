@@ -1,0 +1,7 @@
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\bin\Debug\Task 1 Example.exe.config
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\bin\Debug\Task 1 Example.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\bin\Debug\Task 1 Example.pdb
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\obj\Debug\Task 1 Example.csproj.AssemblyReference.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\obj\Debug\Task 1 Example.csproj.CoreCompileInputs.cache
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\obj\Debug\Task 1 Example.exe
+C:\Users\Alexa\OneDrive\Desktop\Tafe Cert 4 IT\Semester 1 2025\Tuesday Object Oriented Programming\Programs\Task 1 Example\Task 1 Example\obj\Debug\Task 1 Example.pdb

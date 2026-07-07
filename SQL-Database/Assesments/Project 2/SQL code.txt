@@ -1,0 +1,94 @@
+CREATE TABLE patient
+patient_ID int,
+Title varchar (20),
+FirstName varchar (50),
+MiddleInitial char(1),
+LastName varchar(50),
+HouseUnitLotNum varchar (5),
+Street varchar(50),
+Suburb varchar(50),
+State varchar(3),
+PostCode char(4),
+HomePhone char(10),
+MobilePhone char(10),
+MedicareNumber char(16),
+DateOfBirth date,
+Gender varchar(20)
+);
+
+
+CREATE TABLE appointment (
+Practitioner_Ref int NOT NULL,
+AppDate date NOT NULL,
+ApptStartTime time NOT NULL,
+Patient_ref varchar(20),
+PRIMARY KEY (ApptDate, ApptStartTime), 
+
+FOREIGN KEY (Patient_ref) REFERENCES  patients(patient_id)
+);
+
+
+CREATE TABLE practitioner (
+Practioner_ID int NOT NULL,
+title vachar(20),
+FirstName varchar(50),
+MiddleInitial char(1),
+LastName varchar(50),
+HouseUnitLotNum char(50),
+Street char(50),
+Suburb char(50),
+State char(3),
+PostCode char(4),
+HomePhone char(8),
+MobilePhone char(8),
+MedicareNumber char(16),
+MedicalRegistrationNumber char(11),
+DateOfBirth date,
+Gender varchar(20),
+PractitionerType_REF char(50)
+
+
+
+PRIMARY KEY (Practitioner_ID)
+
+);
+
+CREATE TABLE Availability (
+WeekDayName_REF varchar(9),
+Practitioner_REF INT 
+
+);
+
+CREATE TABLE WeekDays (
+WeekDayName varchar(9) 
+
+PRIMARY KEY(WeekDayName)
+
+);
+
+CREATE TABLE PractitionerType(
+PractitionerType varchar(50),
+Medical_Practitioner varchar(6),
+Medical_Radiation_Practitioner varchar(19),
+Diagnostic_Radiographer varchar(22),
+Radiation_Therapist varchar(13),
+Nurse varchar(5),
+Registered_Nurse varchar(16),
+Enrolled_Nurse varchar(13),
+Midwife varchar(7),
+Occupational_Therapist varchar(21),
+Optometrist varchar(11),
+Osteopath varchar(9),
+Physiotherapist varchar(15),
+Physical_Therapist varchar(17),
+Podiatrist varchar(10),
+Psychologist varchar(12)
+
+
+PRIMARY KEY(PractitionerType)
+
+);
+
+
+CREATE TABEL TestManagement(
+Test_Type
