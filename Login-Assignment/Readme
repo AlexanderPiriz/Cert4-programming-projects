@@ -1,0 +1,44 @@
+Account Management Program
+A Python-based account management system demonstrating core software development concepts such as modular programming, 
+data persistence, input validation, and basic authentication workflows. This project forms part of my Cert IV in IT Programming 
+and showcases foundational backend logic and structured application design.
+
+Features
+- User account creation
+- Secure login workflow
+- Update and delete account details
+- Persistent storage using JSON
+- Input validation and error handling
+- Modular code structure for maintainability
+
+Tech Stack
+- Language: Python 3
+- Environment: WSL (Ubuntu)
+- Editor: Visual Studio Code
+- Version Control: Git & GitHub
+
+Running the Application
+bash
+python3 AccountManagementProgram.py
+Project Structure
+Code
+AccountManagementProgram.py
+data/
+    users.json
+modules/
+    account.py
+    validation.py
+
+Key Learning Outcomes
+- Implementing CRUD operations in Python
+- Structuring small-scale applications using modules
+- Managing persistent data with JSON
+- Applying defensive programming techniques
+- Building console-based user interfaces
+
+Future Enhancements
+- Password hashing for secure authentication
+- Logging and audit trails
+- Unit tests for core modules
+- Migration to a REST API using FastAPI or Flask
+- Replace JSON storage with SQLite or PostgreSQL
